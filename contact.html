@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Tram Tran</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/tramlogo.png" alt="Tram Tran Logo" class="logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Work</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="contact-hero">
+            <div class="container">
+                <h1 class="page-title">Contact</h1>
+                <p class="contact-tagline">If you are keen to work together, send me a message!</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-details">
+                            <h2>Get in Touch</h2>
+                            <div class="contact-item">
+                                <strong>Email:</strong>
+                                <a href="mailto:tran.hn.tram@gmail.com">tran.hn.tram@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Phone:</strong>
+                                <a href="tel:0422110568">0422 110 568</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <div class="form-row">
+                                    <div class="form-field">
+                                        <label for="firstName">First Name *</label>
+                                        <input type="text" id="firstName" name="firstName" required>
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="lastName">Last Name *</label>
+                                        <input type="text" id="lastName" name="lastName" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-field">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-field">
+                                    <label for="businessName">Business Name</label>
+                                    <input type="text" id="businessName" name="businessName">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-field">
+                                    <label for="businessDescription">Business Description *</label>
+                                    <textarea id="businessDescription" name="businessDescription" rows="3" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-field">
+                                    <label for="projectDescription">Project Description *</label>
+                                    <textarea id="projectDescription" name="projectDescription" rows="4" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-field">
+                                    <label for="additionalComments">Additional Comments</label>
+                                    <textarea id="additionalComments" name="additionalComments" rows="3"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <button type="submit" class="submit-btn">Send Message</button>
+                            </div>
+                        </form>
+
+                        <div id="thankYouMessage" class="thank-you-message" style="display: none;">
+                            <h3>Thank you!</h3>
+                            <p>Your message has been sent successfully.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <img src="images/tramlogo.png" alt="Tram Tran Logo" class="footer-logo">
+                    <p class="footer-tagline">It's Tram Tran. The name's so nice, you say it almost twice.</p>
+                </div>
+                <div class="footer-right">
+                    <p class="footer-email">tran.hn.tram@gmail.com</p>
+                    <p class="footer-phone">0422 110 568</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
